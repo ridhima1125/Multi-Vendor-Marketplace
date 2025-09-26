@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-Vendor Marketplace</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:600,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">Marketplace</div>
+        <nav>
+            <button onclick="showSection('vendors')">Vendors</button>
+            <button onclick="showSection('orders')">Orders</button>
+            <button onclick="showSection('reviews')">Reviews</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Vendors Section -->
+        <section id="vendors-section">
+            <h2>Vendor Registration & Product Management</h2>
+            <form id="vendor-form">
+                <input type="text" id="vendor-name" placeholder="Vendor Name" required>
+                <input type="text" id="product-name" placeholder="Product Name" required>
+                <input type="number" id="product-price" placeholder="Price ($)" min="1" required>
+                <textarea id="product-desc" placeholder="Product Description" rows="2"></textarea>
+                <button type="submit">Add Product</button>
+            </form>
+            <div id="product-list"></div>
+        </section>
+
+        <!-- Orders Section -->
+        <section id="orders-section" class="hidden">
+            <h2>Order Tracking & Payments</h2>
+            <div id="orders-list">
+                <!-- Demo order -->
+                <div class="order-card">
+                    <strong>Order #1001</strong><br> Product: <span>Laptop Sleeve</span><br> Vendor: <span>GadgetsPro</span><br>
+                    <span>Status:</span> <strong style="color:#4e148c">Shipped</strong>
+                    <div class="actions">
+                        <button onclick="alert('Demo: Payment processed via Stripe API!')">Pay Now</button>
+                        <button disabled>Track</button>
+                    </div>
+                </div>
+                <!-- More orders go here -->
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews-section" class="hidden">
+            <h2>Review & Rating System</h2>
+            <form id="review-form">
+                <input type="text" id="review-vendor" placeholder="Vendor Name" required>
+                <select id="review-rating" name="review-rating" required>
+          <option value="">Rating</option>
+          <option value="5">★★★★★</option>
+          <option value="4">★★★★☆</option>
+          <option value="3">★★★☆☆</option>
+          <option value="2">★★☆☆☆</option>
+          <option value="1">★☆☆☆☆</option>
+        </select>
+                <textarea id="review-text" placeholder="Write your review..." rows="2" required></textarea>
+                <button type="submit">Submit Review</button>
+            </form>
+            <div id="reviews-list"></div>
+        </section>
+    </div>
+</body>
+
+</html>

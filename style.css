@@ -1,0 +1,120 @@
+    body {
+        font-family: 'Montserrat', sans-serif;
+        background: linear-gradient(135deg, #83a4d4, #b6fbff);
+        margin: 0;
+        padding: 0;
+    }
+    
+    header {
+        background: #22223b;
+        color: #fff;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .logo {
+        font-size: 2rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+    
+    nav button {
+        background: #9f86c0;
+        border: none;
+        padding: 0.7rem 1.5rem;
+        border-radius: 25px;
+        font-size: 1rem;
+        color: #fff;
+        cursor: pointer;
+        margin-left: 1rem;
+        transition: background 0.2s;
+    }
+    
+    nav button:hover {
+        background: #5e548e;
+    }
+    
+    .container {
+        max-width: 900px;
+        margin: 2rem auto;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 8px 30px rgba(141, 164, 190, 0.26);
+        padding: 2rem;
+        min-height: 400px;
+    }
+    
+    h2 {
+        color: #4e148c;
+        margin-bottom: 1rem;
+    }
+    
+    form {
+        display: flex;
+        gap: 1rem;
+        flex-direction: column;
+        margin-bottom: 2rem;
+    }
+    
+    input,
+    select,
+    textarea {
+        border: 1px solid #bbc9dc;
+        border-radius: 8px;
+        padding: 0.7rem;
+        font-size: 1rem;
+        transition: border 0.2s;
+    }
+    
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: none;
+        border: 1.5px solid #4e148c;
+    }
+    
+    .product-card,
+    .order-card,
+    .review-card {
+        background: #f6f0ff;
+        border-radius: 10px;
+        padding: 1rem;
+        margin-bottom: 1rem;
+        box-shadow: 0 3px 6px rgba(159, 134, 192, 0.14);
+    }
+    
+    .actions button {
+        background: #4e148c;
+        color: #fff;
+        border: none;
+        padding: 0.4rem 1rem;
+        margin-right: 0.5rem;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 0.9rem;
+    }
+    
+    .actions button:hover {
+        background: #22223b;
+    }
+    
+    .stars {
+        color: gold;
+        font-size: 1.2rem;
+    }
+    
+    .hidden {
+        display: none;
+    }
+    
+    @media (max-width: 600px) {
+        .container {
+            padding: 1rem
+        }
+        header {
+            flex-direction: column;
+            align-items: flex-start
+        }
+    }
